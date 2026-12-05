@@ -60,7 +60,7 @@ author:
     - label: "Website"
       icon: "fas fa-fw fa-link"
       url: "https://www.chrislynham.com"
-      label: "Mastodon"
+    - label: "Mastodon"
       icon: "fab fa-fw fa-mastodon"
       url: "https://mastodon.social/@ChrisLynham"
     - label: "Bluesky"
@@ -70,7 +70,7 @@ author:
       icon: "fab fa-fw fa-github"
       url: "https://github.com/clynham"
     - label: "Threads"
-      icon: "fab fa-fw fa-instagram"
+      icon: "fab fa-fw fa-threads"
       url: "https://www.threads.net/@chrislynham"
     - label: "PixelFed"
       icon: "fab fa-fw fa-pixelfed"
@@ -89,7 +89,7 @@ footer:
       icon: "fab fa-fw fa-github"
       url: "https://github.com/clynham"
     - label: "Threads"
-      icon: "fab fa-fw fa-instagram"
+      icon: "fab fa-fw fa-threads"
       url: "https://www.threads.net/@chrislynham"
     - label: "PixelFed"
       icon: "fab fa-fw fa-pixelfed"
@@ -123,6 +123,6 @@ tag_archive:
   type: liquid
   path: /tags/
 
-#Search
-  lunr:
-    search_within_pages: true
+# Search
+lunr:
+  search_within_pages: true
